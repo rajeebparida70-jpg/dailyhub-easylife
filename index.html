@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Hub — Habits, Budget &amp; Focus</title>
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Daily Hub" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232563eb%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237c3aed%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2244%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%2244%22%20y%3D%2254%22%20width%3D%22104%22%20height%3D%2284%22%20rx%3D%2218%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.18%29%22/%3E%3Cpath%20d%3D%22M68%2098l18%2018%2038-38%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232563eb%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237c3aed%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2244%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20x%3D%2244%22%20y%3D%2254%22%20width%3D%22104%22%20height%3D%2284%22%20rx%3D%2218%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.18%29%22/%3E%3Cpath%20d%3D%22M68%2098l18%2018%2038-38%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E" />
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22Daily%20Hub%22%2C%20%22short_name%22%3A%20%22Daily%20Hub%22%2C%20%22description%22%3A%20%22Track%20your%20daily%20habits%2C%20expenses%2C%20budget%2C%20focus%20timer%2C%20and%20to-dos.%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%23f5f7fb%22%2C%20%22theme_color%22%3A%20%22%232563eb%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/svg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A//www.w3.org/2000/svg%2522%2520viewBox%253D%25220%25200%2520192%2520192%2522%253E%253Cdefs%253E%253ClinearGradient%2520id%253D%2522g%2522%2520x1%253D%25220%2522%2520y1%253D%25220%2522%2520x2%253D%25221%2522%2520y2%253D%25221%2522%253E%253Cstop%2520offset%253D%25220%2525%2522%2520stop-color%253D%2522%25232563eb%2522/%253E%253Cstop%2520offset%253D%2522100%2525%2522%2520stop-color%253D%2522%25237c3aed%2522/%253E%253C/linearGradient%253E%253C/defs%253E%253Crect%2520width%253D%2522192%2522%2520height%253D%2522192%2522%2520rx%253D%252244%2522%2520fill%253D%2522url%2528%2523g%2529%2522/%253E%253Crect%2520x%253D%252244%2522%2520y%253D%252254%2522%2520width%253D%2522104%2522%2520height%253D%252284%2522%2520rx%253D%252218%2522%2520fill%253D%2522rgba%2528255%252C255%252C255%252C0.18%2529%2522/%253E%253Cpath%2520d%253D%2522M68%252098l18%252018%252038-38%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252214%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522/%253E%253C/svg%253E%22%2C%20%22sizes%22%3A%20%22192x192%22%2C%20%22type%22%3A%20%22image/svg%2Bxml%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%7D" />
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --surface-soft: #f8fafc;
+      --done-bg: #f0fdf4;
+      --done-border: #bbf7d0;
+      --blue: #2563eb;
+      --blue-soft: #dbeafe;
+      --green: #16a34a;
+      --green-soft: #dcfce7;
+      --purple: #7c3aed;
+      --purple-soft: #ede9fe;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --radius: 14px;
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #334155;
+      --surface-soft: #0f172a;
+      --done-bg: #052e16;
+      --done-border: #166534;
+      --blue: #60a5fa;
+      --blue-soft: #1e3a8a;
+      --green: #4ade80;
+      --green-soft: #14532d;
+      --purple: #a78bfa;
+      --purple-soft: #3b0764;
+      --amber: #fbbf24;
+      --amber-soft: #451a03;
+      --danger: #f87171;
+      --danger-soft: #450a0a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    /* Top Header & Nav */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      max-width: 100%;
+    }
+
+    .nav {
+      display: flex;
+      gap: 6px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px;
+      border-radius: 12px;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .nav-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .nav-btn.active {
+      background: var(--text);
+      color: var(--card);
+    }
+
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      background: var(--surface-soft);
+    }
+
+    /* Views */
+    .view {
+      display: none;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    :root[data-theme="dark"] .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
+    }
+
+    .hero h2 {
+      margin: 0 0 6px;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #f8fafc;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .btn-hero {
+      background: #ffffff;
+      color: #1e293b;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-hero:hover {
+      opacity: 0.92;
+    }
+
+    /* Grids & Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .home-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .card-header h2,
+    .card-header h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .stat-big {
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 4px 0 8px;
+    }
+
+    .stat-sub {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin: 0 0 14px;
+    }
+
+    .badge {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge.green { background: var(--green-soft); color: var(--green); }
+    .badge.blue { background: var(--blue-soft); color: var(--blue); }
+    .badge.purple { background: var(--purple-soft); color: var(--purple); }
+    .badge.amber { background: var(--amber-soft); color: var(--amber); }
+    .badge.danger { background: var(--danger-soft); color: var(--danger); }
+
+    .streak-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      height: 8px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--green);
+      transition: width 0.25s ease;
+    }
+
+    .progress-fill.blue { background: var(--blue); }
+    .progress-fill.danger { background: var(--danger); }
+
+    /* Category Bar Chart */
+    .chart-card {
+      margin-bottom: 16px;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .chart-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+
+    .chart-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .chart-row {
+      display: grid;
+      grid-template-columns: 62px 1fr 92px;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.84rem;
+    }
+
+    .chart-label {
+      font-weight: 600;
+    }
+
+    .chart-track {
+      height: 10px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .chart-bar {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .bar-Food { background: #16a34a; }
+    .bar-Travel { background: #2563eb; }
+    .bar-Bills { background: #d97706; }
+    .bar-Other { background: #7c3aed; }
+
+    .chart-value {
+      text-align: right;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    /* Forms & Buttons */
+    .inline-form {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .inline-form input,
+    .inline-form select,
+    .edit-row input,
+    .edit-row select {
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.9rem;
+      background: var(--card);
+      color: var(--text);
+      outline: none;
+    }
+
+    .inline-form input:focus,
+    .inline-form select:focus,
+    .edit-row input:focus,
+    .edit-row select:focus {
+      border-color: var(--blue);
+    }
+
+    .grow { flex: 1; min-width: 140px; }
+    .grow-2 { flex: 2; min-width: 150px; }
+    .amt-input { width: 100px; }
+
+    .btn {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 10px;
+      background: var(--blue);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s ease, transform 0.08s ease;
+    }
+
+    :root[data-theme="dark"] .btn {
+      color: #0f172a;
+    }
+
+    .btn:hover { opacity: 0.92; }
+    .btn:active { transform: translateY(1px); }
+    .btn.green { background: var(--green); }
+    .btn.purple { background: var(--purple); }
+    .btn.danger { background: var(--danger); }
+    .btn.secondary {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn.small {
+      padding: 7px 12px;
+      font-size: 0.85rem;
+    }
+
+    .backup-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    /* Lists */
+    .list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .row-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--card);
+    }
+
+    .row-item.done {
+      background: var(--done-bg);
+      border-color: var(--done-border);
+    }
+
+    .row-item.todo-done {
+      background: var(--surface-soft);
+    }
+
+    .edit-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .check-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      cursor: pointer;
+    }
+
+    .check-label input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--green);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .check-label.purple input[type="checkbox"] {
+      accent-color: var(--purple);
+    }
+
+    .row-item.done .item-text,
+    .row-item.todo-done .item-text {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    .row-right,
+    .expense-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .expense-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .amount {
+      font-weight: 700;
+      white-space: nowrap;
+      margin-right: 2px;
+    }
+
+    .cat-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .icon-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      line-height: 1;
+      cursor: pointer;
+      padding: 5px 7px;
+      border-radius: 6px;
+    }
+
+    .icon-btn:hover {
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .delete-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .delete-btn:hover {
+      color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .empty-state {
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+      padding: 16px 8px;
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+    }
+
+    .error-msg {
+      color: var(--danger);
+      font-size: 0.85rem;
+      margin: -4px 0 10px;
+      min-height: 1.1em;
+    }
+
+    /* Timer */
+    .timer-box {
+      text-align: center;
+      padding: 12px 0 6px;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .mode-btn.active {
+      background: var(--purple);
+      color: #ffffff;
+    }
+
+    :root[data-theme="dark"] .mode-btn.active {
+      color: #0f172a;
+    }
+
+    .timer-display {
+      font-size: 3.4rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      margin: 6px 0 16px;
+      color: var(--text);
+    }
+
+    .timer-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .budget-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+
+    .budget-edit {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .budget-edit input {
+      width: 96px;
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      background: var(--card);
+      color: var(--text);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #1e293b;
+      color: #f8fafc;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.3);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* In-page Confirmation Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 90;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      max-width: 400px;
+      width: 100%;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.28);
+    }
+
+    .modal h3 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+    }
+
+    .modal p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .daily-note {
+      width: 100%;
+      min-height: 76px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      resize: vertical;
+      outline: none;
+    }
+
+    .daily-note:focus {
+      border-color: var(--blue);
+    }
+
+    .hidden-file {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <h1>Daily Hub</h1>
+        <p id="today-date">Habits, Expenses &amp; Focus in one place</p>
+      </div>
+      <div class="topbar-right">
+        <nav class="nav" aria-label="Main navigation">
+          <button type="button" class="nav-btn active" data-view="home">Home</button>
+          <button type="button" class="nav-btn" data-view="habits">Habits</button>
+          <button type="button" class="nav-btn" data-view="expenses">Expenses</button>
+          <button type="button" class="nav-btn" data-view="focus">Focus &amp; To-Do</button>
+        </nav>
+        <button type="button" class="theme-btn" id="theme-toggle-btn" aria-label="Toggle dark mode">Dark</button>
+      </div>
+    </header>
+
+    <!-- HOME VIEW -->
+    <main id="view-home" class="view active">
+      <section class="hero">
+        <div>
+          <h2 id="greeting">Welcome back!</h2>
+          <p>Check your daily habits, watch your spending, and finish a focus session.</p>
+        </div>
+        <div class="hero-actions">
+          <span class="hero-pill" id="save-status">Saved locally</span>
+          <button type="button" class="btn-hero" id="new-day-btn">Start New Day</button>
+        </div>
+      </section>
+
+      <div class="grid-3">
+        <!-- Habits Summary -->
+        <article class="card">
+          <div class="card-header">
+            <h3>Today's Habits</h3>
+            <span class="badge green" id="home-habit-badge">0%</span>
+          </div>
+          <div class="stat-big" id="home-habit-stat">0 / 0</div>
+          <div class="progress-track">
+            <div class="progress-fill" id="home-habit-bar"></div>
+          </div>
+          <p class="stat-sub" id="home-habit-note">Keep your daily streak going.</p>
+          <button type="button" class="btn green small" data-view="habits">Open Habits</button>
+        </article>
+
+        <!-- Expense Summary -->
+        <article class="card">
+          <div class="card-header">
+            <h3>Daily Spending</h3>
+            <span class="badge blue" id="home-budget-badge">Budget</span>
+          </div>
+          <div class="stat-big" id="home-expense-stat">₹0</div>
+          <div class="progress-track">
+            <div class="progress-fill blue" id="home-expense-bar"></div>
+          </div>
+          <p class="stat-sub" id="home-expense-note">₹0 remaining today.</p>
+          <button type="button" class="btn small" data-view="expenses">Open Expenses</button>
+        </article>
+
+        <!-- Focus Summary -->
+        <article class="card">
+          <div class="card-header">
+            <h3>Focus Timer</h3>
+            <span class="badge purple" id="home-session-badge">0 sessions</span>
+          </div>
+          <div class="stat-big" id="home-timer-stat">25:00</div>
+          <p class="stat-sub" id="home-todo-note">0 open to-dos waiting.</p>
+          <button type="button" class="btn purple small" data-view="focus">Open Focus &amp; To-Do</button>
+        </article>
+      </div>
+
+      <div class="home-stack">
+        <!-- Quick Today's To-Dos Preview -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Quick To-Do Preview</h3>
+            <button type="button" class="btn secondary small" data-view="focus">Manage all</button>
+          </div>
+          <ul class="list" id="home-todo-list"></ul>
+        </section>
+
+        <!-- Daily Reflection / Note -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Daily Note</h3>
+            <span class="cat-tag" id="note-status">Auto-saved</span>
+          </div>
+          <textarea
+            id="daily-note"
+            class="daily-note"
+            placeholder="Jot down a quick win, reminder, or reflection for today..."
+            aria-label="Daily note"
+          ></textarea>
+        </section>
+
+        <!-- Backup & Restore -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Backup &amp; Restore</h3>
+            <div class="backup-actions">
+              <button type="button" class="btn secondary small" id="export-btn">Export JSON</button>
+              <button type="button" class="btn secondary small" id="import-btn">Import JSON</button>
+              <input type="file" accept=".json,application/json" id="import-file" class="hidden-file" />
+            </div>
+          </div>
+          <p class="stat-sub" style="margin: 0;">Download your habits, streaks, expenses, budget, and to-dos as a single file, or import a backup anytime.</p>
+        </section>
+      </div>
+    </main>
+
+    <!-- HABITS VIEW -->
+    <section id="view-habits" class="view" aria-label="Habit Tracker">
+      <div class="card">
+        <div class="card-header">
+          <h2>Today's Habits</h2>
+          <span class="badge green" id="habit-badge">0 / 0 done</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <form class="inline-form" id="habit-form" novalidate>
+          <input type="text" id="habit-input" class="grow" placeholder="Add a new habit (e.g. Meditate 10 min)" aria-label="New habit name" />
+          <button type="submit" class="btn green">Add Habit</button>
+        </form>
+        <div class="error-msg" id="habit-error" role="alert"></div>
+        <ul class="list" id="habit-list"></ul>
+      </div>
+    </section>
+
+    <!-- EXPENSES VIEW -->
+    <section id="view-expenses" class="view" aria-label="Expense Tracker">
+      <div class="card">
+        <div class="card-header">
+          <h2>Today's Expenses</h2>
+          <span class="badge blue" id="expense-total">Total: ₹0</span>
+        </div>
+
+        <div class="budget-row">
+          <span id="budget-summary">Daily budget: ₹500</span>
+          <div class="budget-edit">
+            <label for="budget-input">Target ₹</label>
+            <input type="number" id="budget-input" min="1" step="any" />
+            <button type="button" class="btn secondary small" id="budget-save-btn">Set</button>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill blue" id="budget-bar"></div>
+        </div>
+
+        <form class="inline-form" id="expense-form" novalidate>
+          <input type="text" id="expense-name" class="grow-2" placeholder="Item (e.g. Lunch)" aria-label="Expense name" />
+          <input type="number" id="expense-amount" class="amt-input" placeholder="₹" min="1" step="any" aria-label="Expense amount" />
+          <select id="expense-category" aria-label="Expense category">
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Bills">Bills</option>
+            <option value="Other">Other</option>
+          </select>
+          <button type="submit" class="btn">Add</button>
+        </form>
+        <div class="error-msg" id="expense-error" role="alert"></div>
+
+        <!-- Spending Breakdown Chart -->
+        <div class="chart-card" id="category-chart">
+          <p class="chart-title">Spending Breakdown by Category</p>
+          <div class="chart-rows" id="chart-rows"></div>
+        </div>
+
+        <ul class="list" id="expense-list"></ul>
+      </div>
+    </section>
+
+    <!-- FOCUS & TO-DO VIEW -->
+    <section id="view-focus" class="view" aria-label="Focus Timer and To-Do List">
+      <div class="grid-2">
+        <!-- Timer Card -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Study / Focus Timer</h2>
+            <span class="badge purple" id="session-badge">0 done today</span>
+          </div>
+          <div class="timer-box">
+            <div class="mode-switch">
+              <button type="button" class="mode-btn active" data-mode="focus">Focus (25m)</button>
+              <button type="button" class="mode-btn" data-mode="break">Break (5m)</button>
+            </div>
+            <div class="timer-display" id="timer-display">25:00</div>
+            <div class="timer-actions">
+              <button type="button" class="btn purple" id="timer-start-btn">Start</button>
+              <button type="button" class="btn secondary" id="timer-reset-btn">Reset</button>
+              <button type="button" class="btn secondary small" id="sound-toggle-btn" aria-pressed="false">Sound: On</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- To-Do Card -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Quick To-Do List</h2>
+            <span class="badge purple" id="todo-badge">0 left</span>
+          </div>
+          <form class="inline-form" id="todo-form" novalidate>
+            <input type="text" id="todo-input" class="grow" placeholder="Add a task (e.g. Revise chapter 3)" aria-label="New task" />
+            <button type="submit" class="btn purple">Add</button>
+          </form>
+          <div class="error-msg" id="todo-error" role="alert"></div>
+          <ul class="list" id="todo-list"></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Start New Day Confirmation Modal -->
+  <div class="modal-backdrop" id="new-day-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <h3 id="modal-title">Start a new day?</h3>
+      <p>Checked habits will increase their streak (unchecked ones reset to 0). Today's expenses, completed to-dos, focus session count, and daily note will clear—your custom habits and daily budget stay saved.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" id="modal-cancel-btn">Cancel</button>
+        <button type="button" class="btn danger" id="modal-confirm-btn">Start New Day</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const STORAGE_KEY = "daily_hub_v7";
+    const CATEGORIES = ["Food", "Travel", "Bills", "Other"];
+
+    const DEFAULT_STATE = {
+      habits: [
+        { id: 1, label: "Drink 8 glasses of water", done: false, streak: 0 },
+        { id: 2, label: "Read for 20 minutes", done: false, streak: 0 },
+        { id: 3, label: "30-minute walk", done: false, streak: 0 }
+      ],
+      expenses: [],
+      dailyBudget: 500,
+      todos: [
+        { id: 1, text: "Plan tomorrow's top priority", done: false }
+      ],
+      sessionsCompleted: 0,
+      soundEnabled: true,
+      dailyNote: "",
+      theme: "light",
+      nextHabitId: 4,
+      nextExpenseId: 1,
+      nextTodoId: 2
+    };
+
+    // Track which row is currently being edited (not saved to localStorage)
+    let editingHabitId = null;
+    let editingExpenseId = null;
+    let editingTodoId = null;
+
+    function sanitizeState(raw) {
+      const parsed = raw && typeof raw === "object" ? raw : {};
+      const habits = Array.isArray(parsed.habits)
+        ? parsed.habits
+            .filter((h) => h && typeof h.label === "string")
+            .map((h, i) => ({
+              id: Number(h.id) || i + 1,
+              label: h.label.trim(),
+              done: Boolean(h.done),
+              streak: Math.max(0, Number(h.streak) || 0)
+            }))
+        : DEFAULT_STATE.habits.map((h) => ({ ...h }));
+
+      const expenses = Array.isArray(parsed.expenses)
+        ? parsed.expenses
+            .filter((e) => e && typeof e.name === "string" && Number(e.amount) > 0)
+            .map((e, i) => ({
+              id: Number(e.id) || i + 1,
+              name: e.name.trim(),
+              amount: Number(e.amount),
+              category: CATEGORIES.includes(e.category) ? e.category : "Other"
+            }))
+        : [];
+
+      const todos = Array.isArray(parsed.todos)
+        ? parsed.todos
+            .filter((t) => t && typeof t.text === "string")
+            .map((t, i) => ({
+              id: Number(t.id) || i + 1,
+              text: t.text.trim(),
+              done: Boolean(t.done)
+            }))
+        : DEFAULT_STATE.todos.map((t) => ({ ...t }));
+
+      const maxHabitId = habits.reduce((m, h) => Math.max(m, h.id), 0);
+      const maxExpId = expenses.reduce((m, e) => Math.max(m, e.id), 0);
+      const maxTodoId = todos.reduce((m, t) => Math.max(m, t.id), 0);
+
+      return {
+        habits,
+        expenses,
+        dailyBudget: Number(parsed.dailyBudget) > 0 ? Number(parsed.dailyBudget) : 500,
+        todos,
+        sessionsCompleted: Math.max(0, Number(parsed.sessionsCompleted) || 0),
+        soundEnabled: parsed.soundEnabled !== false,
+        dailyNote: typeof parsed.dailyNote === "string" ? parsed.dailyNote : "",
+        theme: parsed.theme === "dark" ? "dark" : "light",
+        nextHabitId: Math.max(Number(parsed.nextHabitId) || 1, maxHabitId + 1),
+        nextExpenseId: Math.max(Number(parsed.nextExpenseId) || 1, maxExpId + 1),
+        nextTodoId: Math.max(Number(parsed.nextTodoId) || 1, maxTodoId + 1)
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return sanitizeState(JSON.parse(raw));
+      } catch (e) {
+        // Fallback to defaults
+      }
+      return sanitizeState(DEFAULT_STATE);
+    }
+
+    let state = loadState();
+    const saveStatusEl = document.getElementById("save-status");
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        saveStatusEl.textContent = "Saved locally";
+      } catch (e) {
+        saveStatusEl.textContent = "Session only";
+      }
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement("div");
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    function formatRupees(value) {
+      return `₹${Number(value).toLocaleString("en-IN", { maximumFractionDigits: 2 })}`;
+    }
+
+    function formatTime(totalSeconds) {
+      const mins = Math.floor(totalSeconds / 60);
+      const secs = totalSeconds % 60;
+      return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    }
+
+    // Theme toggle
+    const themeToggleBtn = document.getElementById("theme-toggle-btn");
+
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      themeToggleBtn.textContent = state.theme === "dark" ? "Light" : "Dark";
+    }
+
+    themeToggleBtn.addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      applyTheme();
+      saveState();
+    });
+
+    // Toast Notification
+    let toastTimer = null;
+    const toastEl = document.getElementById("toast");
+
+    function showToast(message) {
+      toastEl.textContent = message;
+      toastEl.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.classList.remove("show");
+      }, 3200);
+    }
+
+    // Gentle Web Audio Chime
+    let audioCtx = null;
+
+    function playChime() {
+      if (!state.soundEnabled) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        const notes = [523.25, 659.25];
+        notes.forEach((freq, i) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.001, audioCtx.currentTime + i * 0.18);
+          gain.gain.exponentialRampToValueAtTime(0.12, audioCtx.currentTime + i * 0.18 + 0.04);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + i * 0.18 + 0.45);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(audioCtx.currentTime + i * 0.18);
+          osc.stop(audioCtx.currentTime + i * 0.18 + 0.48);
+        });
+      } catch (e) {
+        // Ignore audio errors
+      }
+    }
+
+    // Greeting & Date
+    const now = new Date();
+    const hour = now.getHours();
+    const greetingText = hour < 12 ? "Good morning!" : hour < 17 ? "Good afternoon!" : "Good evening!";
+    document.getElementById("greeting").textContent = greetingText;
+    document.getElementById("today-date").textContent = now.toLocaleDateString("en-IN", {
+      weekday: "long",
+      day: "numeric",
+      month: "long"
+    });
+
+    // Navigation
+    function switchView(viewName) {
+      document.querySelectorAll(".view").forEach((el) => {
+        el.classList.toggle("active", el.id === `view-${viewName}`);
+      });
+      document.querySelectorAll(".nav-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.view === viewName);
+      });
+      renderHome();
+    }
+
+    document.body.addEventListener("click", (event) => {
+      const navTrigger = event.target.closest("[data-view]");
+      if (!navTrigger) return;
+      switchView(navTrigger.dataset.view);
+    });
+
+    // Export / Import Backup
+    document.getElementById("export-btn").addEventListener("click", () => {
+      try {
+        const json = JSON.stringify(state, null, 2);
+        const blob = new Blob([json], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = "daily-hub-backup.json";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+        showToast("Backup downloaded: daily-hub-backup.json");
+      } catch (e) {
+        showToast("Could not export backup in this browser.");
+      }
+    });
+
+    const importFileEl = document.getElementById("import-file");
+
+    document.getElementById("import-btn").addEventListener("click", () => {
+      importFileEl.value = "";
+      importFileEl.click();
+    });
+
+    importFileEl.addEventListener("change", (event) => {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result));
+          if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.habits)) {
+            showToast("That file doesn't look like a Daily Hub backup.");
+            return;
+          }
+          state = sanitizeState(parsed);
+          editingHabitId = null;
+          editingExpenseId = null;
+          editingTodoId = null;
+          budgetInputEl.value = state.dailyBudget;
+          applyTheme();
+          saveState();
+          renderHabits();
+          renderExpenses();
+          renderTodos();
+          renderTimer();
+          renderNote();
+          renderHome();
+          showToast("Backup restored!");
+        } catch (e) {
+          showToast("Could not read that JSON file.");
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    // Start New Day Modal
+    const newDayModal = document.getElementById("new-day-modal");
+
+    document.getElementById("new-day-btn").addEventListener("click", () => {
+      newDayModal.classList.add("open");
+    });
+
+    document.getElementById("modal-cancel-btn").addEventListener("click", () => {
+      newDayModal.classList.remove("open");
+    });
+
+    newDayModal.addEventListener("click", (event) => {
+      if (event.target === newDayModal) newDayModal.classList.remove("open");
+    });
+
+    document.getElementById("modal-confirm-btn").addEventListener("click", () => {
+      state.habits.forEach((h) => {
+        h.streak = h.done ? (Number(h.streak) || 0) + 1 : 0;
+        h.done = false;
+      });
+      state.expenses = [];
+      state.todos = state.todos.filter((t) => !t.done);
+      state.sessionsCompleted = 0;
+      state.dailyNote = "";
+      editingHabitId = null;
+      editingExpenseId = null;
+      editingTodoId = null;
+
+      saveState();
+      renderHabits();
+      renderExpenses();
+      renderTodos();
+      renderTimer();
+      renderNote();
+      renderHome();
+
+      newDayModal.classList.remove("open");
+      showToast("New day started! Streaks updated.");
+    });
+
+    // Home Dashboard
+    function renderHome() {
+      const hDone = state.habits.filter((h) => h.done).length;
+      const hTotal = state.habits.length;
+      const hPct = hTotal > 0 ? Math.round((hDone / hTotal) * 100) : 0;
+      const bestStreak = state.habits.reduce((max, h) => Math.max(max, Number(h.streak) || 0), 0);
+
+      document.getElementById("home-habit-badge").textContent = `${hPct}%`;
+      document.getElementById("home-habit-stat").textContent = `${hDone} / ${hTotal}`;
+      document.getElementById("home-habit-bar").style.width = `${hPct}%`;
+      document.getElementById("home-habit-note").textContent =
+        hTotal === 0
+          ? "Add your first habit to begin."
+          : bestStreak > 0
+            ? `Best active streak: ${bestStreak} day${bestStreak === 1 ? "" : "s"}`
+            : hDone === hTotal
+              ? "All habits completed today!"
+              : `${hTotal - hDone} habit(s) left today.`;
+
+      const spent = state.expenses.reduce((sum, item) => sum + item.amount, 0);
+      const budgetPct = Math.min(100, Math.round((spent / state.dailyBudget) * 100));
+      const remaining = state.dailyBudget - spent;
+      const budgetBadge = document.getElementById("home-budget-badge");
+      const budgetBar = document.getElementById("home-expense-bar");
+
+      document.getElementById("home-expense-stat").textContent = formatRupees(spent);
+      budgetBar.style.width = `${budgetPct}%`;
+      if (remaining < 0) {
+        budgetBadge.textContent = "Over budget";
+        budgetBadge.className = "badge danger";
+        budgetBar.className = "progress-fill danger";
+        document.getElementById("home-expense-note").textContent = `${formatRupees(Math.abs(remaining))} over your ${formatRupees(state.dailyBudget)} target.`;
+      } else {
+        budgetBadge.textContent = `${budgetPct}% used`;
+        budgetBadge.className = "badge blue";
+        budgetBar.className = "progress-fill blue";
+        document.getElementById("home-expense-note").textContent = `${formatRupees(remaining)} remaining today.`;
+      }
+
+      document.getElementById("home-session-badge").textContent = `${state.sessionsCompleted} sessions`;
+      document.getElementById("home-timer-stat").textContent = formatTime(timerSeconds);
+      const openTodos = state.todos.filter((t) => !t.done).length;
+      document.getElementById("home-todo-note").textContent =
+        openTodos === 0 ? "All to-dos done!" : `${openTodos} open to-do(s) waiting.`;
+
+      const previewEl = document.getElementById("home-todo-list");
+      const topTodos = state.todos.slice(0, 3);
+      if (topTodos.length === 0) {
+        previewEl.innerHTML = `<li class="empty-state">No tasks yet. Open Focus &amp; To-Do to add one.</li>`;
+      } else {
+        previewEl.innerHTML = topTodos
+          .map(
+            (todo) => `
+              <li class="row-item ${todo.done ? "todo-done" : ""}">
+                <label class="check-label purple">
+                  <input type="checkbox" data-action="home-toggle-todo" data-id="${todo.id}" ${todo.done ? "checked" : ""} />
+                  <span class="item-text">${escapeHtml(todo.text)}</span>
+                </label>
+              </li>
+            `
+          )
+          .join("");
+      }
+    }
+
+    document.getElementById("home-todo-list").addEventListener("change", (event) => {
+      const box = event.target.closest('[data-action="home-toggle-todo"]');
+      if (!box) return;
+      const todo = state.todos.find((t) => t.id === Number(box.dataset.id));
+      if (!todo) return;
+      todo.done = box.checked;
+      saveState();
+      renderTodos();
+      renderHome();
+    });
+
+    // Habits Feature (with inline editing)
+    const habitFormEl = document.getElementById("habit-form");
+    const habitInputEl = document.getElementById("habit-input");
+    const habitErrorEl = document.getElementById("habit-error");
+    const habitListEl = document.getElementById("habit-list");
+    const habitBadgeEl = document.getElementById("habit-badge");
+    const progressFillEl = document.getElementById("progress-fill");
+
+    function renderHabits() {
+      const doneCount = state.habits.filter((h) => h.done).length;
+      const total = state.habits.length;
+      const pct = total > 0 ? Math.round((doneCount / total) * 100) : 0;
+
+      habitBadgeEl.textContent = `${doneCount} / ${total} done`;
+      progressFillEl.style.width = `${pct}%`;
+
+      if (total === 0) {
+        habitListEl.innerHTML = `<li class="empty-state">No habits yet. Add your first habit above!</li>`;
+        return;
+      }
+
+      habitListEl.innerHTML = state.habits
+        .map((h) => {
+          if (editingHabitId === h.id) {
+            return `
+              <li class="row-item">
+                <form class="edit-row" data-action="save-habit" data-id="${h.id}">
+                  <input type="text" class="grow" name="label" value="${escapeHtml(h.label)}" aria-label="Edit habit name" required />
+                  <button type="submit" class="btn green small">Save</button>
+                  <button type="button" class="btn secondary small" data-action="cancel-habit">Cancel</button>
+                </form>
+              </li>
+            `;
+          }
+          return `
+            <li class="row-item ${h.done ? "done" : ""}">
+              <label class="check-label">
+                <input type="checkbox" data-action="toggle-habit" data-id="${h.id}" ${h.done ? "checked" : ""} />
+                <span class="item-text">${escapeHtml(h.label)}</span>
+              </label>
+              <div class="row-right">
+                ${h.streak > 0 ? `<span class="streak-pill" title="Current streak">🔥 ${h.streak}d</span>` : ""}
+                <button type="button" class="icon-btn" data-action="edit-habit" data-id="${h.id}">Edit</button>
+                <button type="button" class="delete-btn" data-action="delete-habit" data-id="${h.id}" aria-label="Remove ${escapeHtml(h.label)}">&times;</button>
+              </div>
+            </li>
+          `;
+        })
+        .join("");
+    }
+
+    habitFormEl.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const label = habitInputEl.value.trim();
+      if (!label) {
+        habitErrorEl.textContent = "Please enter a habit name.";
+        return;
+      }
+      habitErrorEl.textContent = "";
+      state.habits.push({ id: state.nextHabitId++, label, done: false, streak: 0 });
+      habitInputEl.value = "";
+      habitInputEl.focus();
+      saveState();
+      renderHabits();
+      renderHome();
+    });
+
+    habitListEl.addEventListener("click", (event) => {
+      const editBtn = event.target.closest('[data-action="edit-habit"]');
+      if (editBtn) {
+        editingHabitId = Number(editBtn.dataset.id);
+        renderHabits();
+        return;
+      }
+
+      if (event.target.closest('[data-action="cancel-habit"]')) {
+        editingHabitId = null;
+        renderHabits();
+        return;
+      }
+
+      const del = event.target.closest('[data-action="delete-habit"]');
+      if (del) {
+        const idx = state.habits.findIndex((h) => h.id === Number(del.dataset.id));
+        if (idx !== -1) {
+          if (editingHabitId === Number(del.dataset.id)) editingHabitId = null;
+          state.habits.splice(idx, 1);
+          saveState();
+          renderHabits();
+          renderHome();
+        }
+        return;
+      }
+
+      const box = event.target.closest('[data-action="toggle-habit"]');
+      if (box) {
+        const habit = state.habits.find((h) => h.id === Number(box.dataset.id));
+        if (habit) {
+          habit.done = box.checked;
+          saveState();
+          renderHabits();
+          renderHome();
+        }
+      }
+    });
+
+    habitListEl.addEventListener("submit", (event) => {
+      const form = event.target.closest('[data-action="save-habit"]');
+      if (!form) return;
+      event.preventDefault();
+      const id = Number(form.dataset.id);
+      const label = form.elements.label.value.trim();
+      if (!label) {
+        habitErrorEl.textContent = "Habit name cannot be empty.";
+        return;
+      }
+      const habit = state.habits.find((h) => h.id === id);
+      if (habit) habit.label = label;
+      habitErrorEl.textContent = "";
+      editingHabitId = null;
+      saveState();
+      renderHabits();
+      renderHome();
+    });
+
+    // Expenses Feature (with category bar chart & inline editing)
+    const expenseFormEl = document.getElementById("expense-form");
+    const expenseNameEl = document.getElementById("expense-name");
+    const expenseAmountEl = document.getElementById("expense-amount");
+    const expenseCategoryEl = document.getElementById("expense-category");
+    const expenseErrorEl = document.getElementById("expense-error");
+    const expenseListEl = document.getElementById("expense-list");
+    const expenseTotalEl = document.getElementById("expense-total");
+    const budgetInputEl = document.getElementById("budget-input");
+    const budgetSummaryEl = document.getElementById("budget-summary");
+    const budgetBarEl = document.getElementById("budget-bar");
+    const chartRowsEl = document.getElementById("chart-rows");
+
+    budgetInputEl.value = state.dailyBudget;
+
+    function renderExpenses() {
+      const total = state.expenses.reduce((sum, item) => sum + item.amount, 0);
+      const pct = Math.min(100, Math.round((total / state.dailyBudget) * 100));
+      expenseTotalEl.textContent = `Total: ${formatRupees(total)}`;
+      budgetSummaryEl.textContent =
+        total > state.dailyBudget
+          ? `Over daily budget (${formatRupees(state.dailyBudget)}) by ${formatRupees(total - state.dailyBudget)}`
+          : `Daily budget: ${formatRupees(state.dailyBudget)} (${formatRupees(state.dailyBudget - total)} left)`;
+      budgetBarEl.style.width = `${pct}%`;
+      budgetBarEl.className = total > state.dailyBudget ? "progress-fill danger" : "progress-fill blue";
+
+      // Category Bar Chart
+      const totalsByCat = { Food: 0, Travel: 0, Bills: 0, Other: 0 };
+      state.expenses.forEach((item) => {
+        totalsByCat[item.category] = (totalsByCat[item.category] || 0) + item.amount;
+      });
+      chartRowsEl.innerHTML = CATEGORIES.map((cat) => {
+        const val = totalsByCat[cat] || 0;
+        const share = total > 0 ? Math.round((val / total) * 100) : 0;
+        return `
+          <div class="chart-row">
+            <span class="chart-label">${cat}</span>
+            <div class="chart-track">
+              <div class="chart-bar bar-${cat}" style="width: ${share}%"></div>
+            </div>
+            <span class="chart-value">${formatRupees(val)} (${share}%)</span>
+          </div>
+        `;
+      }).join("");
+
+      if (state.expenses.length === 0) {
+        expenseListEl.innerHTML = `<li class="empty-state">No expenses logged yet. Add one above!</li>`;
+        return;
+      }
+
+      expenseListEl.innerHTML = state.expenses
+        .map((item) => {
+          if (editingExpenseId === item.id) {
+            const options = CATEGORIES.map(
+              (c) => `<option value="${c}" ${item.category === c ? "selected" : ""}>${c}</option>`
+            ).join("");
+            return `
+              <li class="row-item">
+                <form class="edit-row" data-action="save-expense" data-id="${item.id}">
+                  <input type="text" class="grow-2" name="name" value="${escapeHtml(item.name)}" aria-label="Edit item name" required />
+                  <input type="number" class="amt-input" name="amount" value="${item.amount}" min="1" step="any" aria-label="Edit amount" required />
+                  <select name="category" aria-label="Edit category">${options}</select>
+                  <button type="submit" class="btn small">Save</button>
+                  <button type="button" class="btn secondary small" data-action="cancel-expense">Cancel</button>
+                </form>
+              </li>
+            `;
+          }
+          return `
+            <li class="row-item">
+              <div class="expense-left">
+                <span>${escapeHtml(item.name)}</span>
+                <span class="cat-tag">${escapeHtml(item.category)}</span>
+              </div>
+              <div class="expense-right">
+                <span class="amount">${formatRupees(item.amount)}</span>
+                <button type="button" class="icon-btn" data-action="edit-expense" data-id="${item.id}">Edit</button>
+                <button type="button" class="delete-btn" data-action="delete-expense" data-id="${item.id}" aria-label="Remove ${escapeHtml(item.name)}">&times;</button>
+              </div>
+            </li>
+          `;
+        })
+        .join("");
+    }
+
+    document.getElementById("budget-save-btn").addEventListener("click", () => {
+      const value = Number(budgetInputEl.value);
+      if (!Number.isFinite(value) || value <= 0) {
+        expenseErrorEl.textContent = "Budget target must be greater than 0.";
+        return;
+      }
+      expenseErrorEl.textContent = "";
+      state.dailyBudget = value;
+      saveState();
+      renderExpenses();
+      renderHome();
+      showToast(`Daily budget set to ${formatRupees(value)}`);
+    });
+
+    expenseFormEl.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = expenseNameEl.value.trim();
+      const amount = Number(expenseAmountEl.value);
+      const category = expenseCategoryEl.value;
+
+      if (!name) {
+        expenseErrorEl.textContent = "Please enter an item name.";
+        return;
+      }
+      if (!Number.isFinite(amount) || amount <= 0) {
+        expenseErrorEl.textContent = "Please enter an amount greater than 0.";
+        return;
+      }
+
+      expenseErrorEl.textContent = "";
+      state.expenses.push({ id: state.nextExpenseId++, name, amount, category });
+      expenseNameEl.value = "";
+      expenseAmountEl.value = "";
+      expenseNameEl.focus();
+      saveState();
+      renderExpenses();
+      renderHome();
+    });
+
+    expenseListEl.addEventListener("click", (event) => {
+      const editBtn = event.target.closest('[data-action="edit-expense"]');
+      if (editBtn) {
+        editingExpenseId = Number(editBtn.dataset.id);
+        renderExpenses();
+        return;
+      }
+
+      if (event.target.closest('[data-action="cancel-expense"]')) {
+        editingExpenseId = null;
+        renderExpenses();
+        return;
+      }
+
+      const del = event.target.closest('[data-action="delete-expense"]');
+      if (!del) return;
+      const idx = state.expenses.findIndex((i) => i.id === Number(del.dataset.id));
+      if (idx !== -1) {
+        if (editingExpenseId === Number(del.dataset.id)) editingExpenseId = null;
+        state.expenses.splice(idx, 1);
+        saveState();
+        renderExpenses();
+        renderHome();
+      }
+    });
+
+    expenseListEl.addEventListener("submit", (event) => {
+      const form = event.target.closest('[data-action="save-expense"]');
+      if (!form) return;
+      event.preventDefault();
+      const id = Number(form.dataset.id);
+      const name = form.elements.name.value.trim();
+      const amount = Number(form.elements.amount.value);
+      const category = form.elements.category.value;
+
+      if (!name || !Number.isFinite(amount) || amount <= 0) {
+        expenseErrorEl.textContent = "Enter a valid name and amount greater than 0.";
+        return;
+      }
+      const item = state.expenses.find((i) => i.id === id);
+      if (item) {
+        item.name = name;
+        item.amount = amount;
+        item.category = category;
+      }
+      expenseErrorEl.textContent = "";
+      editingExpenseId = null;
+      saveState();
+      renderExpenses();
+      renderHome();
+    });
+
+    // Focus Timer Feature
+    const DURATIONS = { focus: 25 * 60, break: 5 * 60 };
+    let timerMode = "focus";
+    let timerSeconds = DURATIONS.focus;
+    let timerInterval = null;
+
+    const timerDisplayEl = document.getElementById("timer-display");
+    const timerStartBtn = document.getElementById("timer-start-btn");
+    const sessionBadgeEl = document.getElementById("session-badge");
+    const soundToggleBtn = document.getElementById("sound-toggle-btn");
+
+    function renderTimer() {
+      timerDisplayEl.textContent = formatTime(timerSeconds);
+      sessionBadgeEl.textContent = `${state.sessionsCompleted} done today`;
+      timerStartBtn.textContent = timerInterval ? "Pause" : "Start";
+      soundToggleBtn.textContent = state.soundEnabled ? "Sound: On" : "Sound: Off";
+      soundToggleBtn.setAttribute("aria-pressed", String(!state.soundEnabled));
+      document.getElementById("home-timer-stat").textContent = formatTime(timerSeconds);
+    }
+
+    function stopTimer() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    soundToggleBtn.addEventListener("click", () => {
+      state.soundEnabled = !state.soundEnabled;
+      saveState();
+      renderTimer();
+    });
+
+    timerStartBtn.addEventListener("click", () => {
+      if (timerInterval) {
+        stopTimer();
+        renderTimer();
+        return;
+      }
+      timerInterval = setInterval(() => {
+        if (timerSeconds > 0) {
+          timerSeconds -= 1;
+          renderTimer();
+        } else {
+          stopTimer();
+          playChime();
+          if (timerMode === "focus") {
+            state.sessionsCompleted += 1;
+            saveState();
+            showToast("Focus session complete! Time for a short break.");
+          } else {
+            showToast("Break is over — ready for another focus session?");
+          }
+          timerSeconds = DURATIONS[timerMode];
+          renderTimer();
+          renderHome();
+        }
+      }, 1000);
+      renderTimer();
+    });
+
+    document.getElementById("timer-reset-btn").addEventListener("click", () => {
+      stopTimer();
+      timerSeconds = DURATIONS[timerMode];
+      renderTimer();
+    });
+
+    document.querySelectorAll(".mode-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        stopTimer();
+        timerMode = btn.dataset.mode;
+        timerSeconds = DURATIONS[timerMode];
+        document.querySelectorAll(".mode-btn").forEach((b) => {
+          b.classList.toggle("active", b === btn);
+        });
+        renderTimer();
+      });
+    });
+
+    // Quick To-Do List Feature (with inline editing)
+    const todoFormEl = document.getElementById("todo-form");
+    const todoInputEl = document.getElementById("todo-input");
+    const todoErrorEl = document.getElementById("todo-error");
+    const todoListEl = document.getElementById("todo-list");
+    const todoBadgeEl = document.getElementById("todo-badge");
+
+    function renderTodos() {
+      const remaining = state.todos.filter((t) => !t.done).length;
+      todoBadgeEl.textContent = `${remaining} left`;
+
+      if (state.todos.length === 0) {
+        todoListEl.innerHTML = `<li class="empty-state">No tasks yet. Add one above!</li>`;
+        return;
+      }
+
+      todoListEl.innerHTML = state.todos
+        .map((t) => {
+          if (editingTodoId === t.id) {
+            return `
+              <li class="row-item">
+                <form class="edit-row" data-action="save-todo" data-id="${t.id}">
+                  <input type="text" class="grow" name="text" value="${escapeHtml(t.text)}" aria-label="Edit task" required />
+                  <button type="submit" class="btn purple small">Save</button>
+                  <button type="button" class="btn secondary small" data-action="cancel-todo">Cancel</button>
+                </form>
+              </li>
+            `;
+          }
+          return `
+            <li class="row-item ${t.done ? "todo-done" : ""}">
+              <label class="check-label purple">
+                <input type="checkbox" data-action="toggle-todo" data-id="${t.id}" ${t.done ? "checked" : ""} />
+                <span class="item-text">${escapeHtml(t.text)}</span>
+              </label>
+              <div class="row-right">
+                <button type="button" class="icon-btn" data-action="edit-todo" data-id="${t.id}">Edit</button>
+                <button type="button" class="delete-btn" data-action="delete-todo" data-id="${t.id}" aria-label="Remove ${escapeHtml(t.text)}">&times;</button>
+              </div>
+            </li>
+          `;
+        })
+        .join("");
+    }
+
+    todoFormEl.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const text = todoInputEl.value.trim();
+      if (!text) {
+        todoErrorEl.textContent = "Please enter a task.";
+        return;
+      }
+      todoErrorEl.textContent = "";
+      state.todos.push({ id: state.nextTodoId++, text, done: false });
+      todoInputEl.value = "";
+      todoInputEl.focus();
+      saveState();
+      renderTodos();
+      renderHome();
+    });
+
+    todoListEl.addEventListener("click", (event) => {
+      const editBtn = event.target.closest('[data-action="edit-todo"]');
+      if (editBtn) {
+        editingTodoId = Number(editBtn.dataset.id);
+        renderTodos();
+        return;
+      }
+
+      if (event.target.closest('[data-action="cancel-todo"]')) {
+        editingTodoId = null;
+        renderTodos();
+        return;
+      }
+
+      const del = event.target.closest('[data-action="delete-todo"]');
+      if (del) {
+        const idx = state.todos.findIndex((t) => t.id === Number(del.dataset.id));
+        if (idx !== -1) {
+          if (editingTodoId === Number(del.dataset.id)) editingTodoId = null;
+          state.todos.splice(idx, 1);
+          saveState();
+          renderTodos();
+          renderHome();
+        }
+        return;
+      }
+
+      const box = event.target.closest('[data-action="toggle-todo"]');
+      if (box) {
+        const todo = state.todos.find((t) => t.id === Number(box.dataset.id));
+        if (todo) {
+          todo.done = box.checked;
+          saveState();
+          renderTodos();
+          renderHome();
+        }
+      }
+    });
+
+    todoListEl.addEventListener("submit", (event) => {
+      const form = event.target.closest('[data-action="save-todo"]');
+      if (!form) return;
+      event.preventDefault();
+      const id = Number(form.dataset.id);
+      const text = form.elements.text.value.trim();
+      if (!text) {
+        todoErrorEl.textContent = "Task cannot be empty.";
+        return;
+      }
+      const todo = state.todos.find((t) => t.id === id);
+      if (todo) todo.text = text;
+      todoErrorEl.textContent = "";
+      editingTodoId = null;
+      saveState();
+      renderTodos();
+      renderHome();
+    });
+
+    // Daily Note (auto-saves as you type)
+    const dailyNoteEl = document.getElementById("daily-note");
+    const noteStatusEl = document.getElementById("note-status");
+
+    function renderNote() {
+      dailyNoteEl.value = state.dailyNote || "";
+    }
+
+    dailyNoteEl.addEventListener("input", () => {
+      state.dailyNote = dailyNoteEl.value;
+      saveState();
+      noteStatusEl.textContent = "Saved";
+    });
+
+    // Initial render
+    applyTheme();
+    renderNote();
+    renderHabits();
+    renderExpenses();
+    renderTodos();
+    renderTimer();
+    renderHome();
+  </script>
+</body>
+</html>
